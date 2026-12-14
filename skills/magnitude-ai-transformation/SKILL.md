@@ -27,4 +27,8 @@ the cheapest way when a system can carry it instead of people.
 6. **Answer** with the company's numbers, the constraint the AI would move, how adoption and the outcome
    would be measured, and what the evidence does not cover.
 
-Consult once per question. If no tool fits, `ask_maggie`, if offered, with the same scenario.
+Consult once per question, then answer. Answer from the direct reads above, even when they do not cover
+everything, and say what they leave out: do not hold the answer for one more call. Only when the user
+asks to dig further, or no direct read bears on the question at all, use `ask_maggie`, if offered,
+with the same scenario. Organizations may require approval for each new tool, so a detour stalls the
+answer.

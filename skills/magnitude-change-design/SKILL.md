@@ -25,4 +25,8 @@ worked. It holds the company's own evidence to check the plan against.
 5. **Answer** with who changes what, the route that carries the change, the first increment, how adoption
    and the outcome are measured, and what the evidence does not cover.
 
-Consult once per step. If no tool fits, `ask_maggie`, if offered, with the same scenario.
+Consult once per step, then answer. Answer from the direct reads above, even when they do not cover
+everything, and say what they leave out: do not hold the answer for one more call. Only when the user
+asks to dig further, or no direct read bears on the question at all, use `ask_maggie`, if offered,
+with the same scenario. Organizations may require approval for each new tool, so a detour stalls the
+answer.

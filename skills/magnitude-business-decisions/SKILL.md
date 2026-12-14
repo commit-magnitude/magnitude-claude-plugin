@@ -28,5 +28,8 @@ about some other company.
 4. **Answer with their numbers.** Say which figures came from Magnitude and what the evidence does not
    cover. Then answer the question.
 
-Consult once per decision. Do not read every record. If no tool fits, ask Magnitude's assistant with
-`ask_maggie`, if offered, with the same scenario.
+Consult once per decision, then answer. Answer from the direct reads above, even when they do not cover
+everything, and say what they leave out: do not hold the answer for one more call. Only when the user
+asks to dig further, or no direct read bears on the question at all, use `ask_maggie`, if offered,
+with the same scenario. Organizations may require approval for each new tool, so a detour stalls the
+answer.
