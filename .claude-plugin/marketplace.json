@@ -1,0 +1,19 @@
+{
+  "name": "magnitude",
+  "owner": {
+    "name": "Magnitude"
+  },
+  "metadata": {
+    "description": "Magnitude for Claude: your company's business model, evidence and improvement method, with the skills that tell Claude when to use them.",
+    "version": "0.4.0"
+  },
+  "plugins": [
+    {
+      "name": "magnitude",
+      "source": "./",
+      "description": "Grounds business decisions, AI-transformation choices and improvement plans in your own company through the Magnitude connector.",
+      "version": "0.4.0",
+      "category": "productivity"
+    }
+  ]
+}

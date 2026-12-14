@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "magnitude": {
+      "type": "http",
+      "url": "https://magnitude-demo.yuval-yeret.workers.dev/mcp"
+    }
+  }
+}

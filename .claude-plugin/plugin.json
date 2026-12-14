@@ -1,0 +1,17 @@
+{
+  "name": "magnitude",
+  "version": "0.4.0",
+  "description": "Grounds business decisions, AI-transformation choices and improvement plans in your own company: its business model, KPIs, evidence and improvement method, through the Magnitude connector.",
+  "author": {
+    "name": "Magnitude"
+  },
+  "keywords": [
+    "business performance",
+    "AI transformation",
+    "improvement",
+    "KPIs",
+    "cash",
+    "pipeline"
+  ],
+  "homepage": "https://github.com/commit-magnitude/magnitude-claude-plugin"
+}
